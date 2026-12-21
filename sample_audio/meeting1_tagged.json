@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.03,
+    "end": 1.03,
+    "speaker": "David",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 1.18,
+    "end": 2.71,
+    "speaker": "David",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 3.57,
+    "end": 5.19,
+    "speaker": "David",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 6.06,
+    "end": 6.7,
+    "speaker": "Zira",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 7.52,
+    "end": 10.34,
+    "speaker": "Zira",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 11.13,
+    "end": 13.65,
+    "speaker": "David",
+    "raw_id": "SPEAKER_01"
+  }
+]

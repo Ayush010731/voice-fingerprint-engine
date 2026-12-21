@@ -1,0 +1,188 @@
+[
+  {
+    "start": 0.03,
+    "end": 3.32,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 3.57,
+    "end": 4.67,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 4.91,
+    "end": 5.36,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 5.67,
+    "end": 6.63,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 7.07,
+    "end": 9.06,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 9.63,
+    "end": 11.05,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 11.42,
+    "end": 15.51,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 15.79,
+    "end": 16.75,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 17.26,
+    "end": 22.51,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 23.01,
+    "end": 23.49,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 23.79,
+    "end": 25.73,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 27.66,
+    "end": 30.32,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 31.1,
+    "end": 33.51,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 34.15,
+    "end": 35.62,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 36.23,
+    "end": 38.17,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 38.66,
+    "end": 39.6,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 40.35,
+    "end": 44.94,
+    "speaker": "Nikhil",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 44.97,
+    "end": 47.28,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 47.75,
+    "end": 48.41,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 48.73,
+    "end": 50.22,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 50.35,
+    "end": 52.87,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 53.15,
+    "end": 57.47,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 58.62,
+    "end": 66.16,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 66.37,
+    "end": 69.32,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 69.74,
+    "end": 72.21,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 72.8,
+    "end": 73.23,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 73.5,
+    "end": 74.31,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 74.74,
+    "end": 78.92,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 79.33,
+    "end": 80.12,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 81.47,
+    "end": 83.9,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  },
+  {
+    "start": 84.03,
+    "end": 84.96,
+    "speaker": "Balaji",
+    "raw_id": "SPEAKER_00"
+  }
+]

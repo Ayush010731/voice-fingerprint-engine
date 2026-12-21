@@ -1,0 +1,20 @@
+[
+  {
+    "start": 0.03,
+    "end": 2.26,
+    "speaker": "David",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 3.07,
+    "end": 4.67,
+    "speaker": "David",
+    "raw_id": "SPEAKER_01"
+  },
+  {
+    "start": 5.53,
+    "end": 9.46,
+    "speaker": "Zira",
+    "raw_id": "SPEAKER_00"
+  }
+]
